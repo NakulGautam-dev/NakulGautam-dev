@@ -1,112 +1,35 @@
-# Hi 👋, I'm Nakul Gautam
+# <h1 align="center">Hi 👋, I'm Nakul Gautam</h1>
 
-### 🚀 Full Stack Developer | AI/ML Engineer | Automation Enthusiast
+<h3 align="center">
+🚀 Full Stack Developer | 🤖 AI/ML Engineer | ⚡ Automation Enthusiast
+</h3>
 
-I'm a passionate developer who enjoys building intelligent software systems that solve real-world problems.
+<p align="center">
+Building intelligent products with Web Development, Artificial Intelligence, and IoT.
+</p>
 
-My expertise spans across:
-
-* 🌐 Full Stack Web Development
-* 🤖 Artificial Intelligence & Machine Learning
-* 🔄 Workflow Automation
-* ☁️ Cloud & Deployment
-* 📊 Data Processing & Analytics
-* 📡 IoT Solutions
-
-I love transforming ideas into scalable products that combine modern web technologies with AI-powered intelligence.
-
----
-
-## 🔥 Featured Projects
-
-### 🎓 MentorMap – AI-Powered Mentorship Platform
-
-A full-stack mentorship ecosystem connecting students with mentors for personalized guidance and growth.
-
-#### Key Features
-
-* Secure JWT Authentication
-* Google OAuth Integration
-* Real-Time Messaging System
-* Smart Mentor Matching
-* Student & Mentor Dashboards
-* Admin Management Panel
-* Email Verification System
-* Responsive Modern UI
-
-#### Tech Stack
-
-```text
-React.js
-Node.js
-Express.js
-MongoDB
-JWT
-Google OAuth
-Mailjet
-Zustand
-Vercel
-Render
-```
+<p align="center">
+  <a href="https://mentormap-seven.vercel.app/">🌐 MentorMap Live</a> •
+  <a href="https://github.com/NakulGautam-dev">💻 GitHub</a> •
+  <a href="https://www.linkedin.com/in/nakul-gautam-6693282a6/">🔗 LinkedIn</a>
+</p>
 
 ---
 
-### 🤖 AI HR Resume Shortlisting System
+## 👨‍💻 About Me
 
-An enterprise-grade AI recruitment platform that intelligently evaluates and ranks candidates.
+I'm a passionate software developer focused on building impactful products that combine modern web technologies, artificial intelligence, automation, and IoT.
 
-#### Key Features
+I enjoy solving real-world problems through scalable software systems and continuously learning new technologies.
 
-* Resume & Job Description Parsing
-* Gemini AI Integration
-* Semantic Skill Matching
-* Deterministic Candidate Scoring
-* Human Review Workflow
-* Candidate Ranking Engine
-* Interactive Dashboard
-* PDF/HTML Report Generation
+### 🎯 Current Focus
 
-#### Tech Stack
-
-```text
-Python
-Gemini AI
-Sentence Transformers
-Streamlit
-Scikit-Learn
-Pandas
-NumPy
-ReportLab
-Plotly
-```
-
----
-
-### 💧 Smart Water Tank Monitoring System (IoT)
-
-An intelligent IoT-based water conservation solution designed to prevent water overflow and reduce water wastage.
-
-#### Key Features
-
-* Real-Time Water Level Monitoring
-* Automatic Overflow Detection
-* Email Alerts to Tank Owner
-* Neighbor Notification System
-* Water Conservation Focus
-* Remote Monitoring Capability
-* Automated Threshold-Based Alerts
-
-#### Tech Stack
-
-```text
-Arduino
-ESP8266
-Ultrasonic Sensors
-ThingSpeak
-IoT
-Embedded Systems
-Wi-Fi Communication
-```
+* Full Stack Web Development
+* Artificial Intelligence & Machine Learning
+* Agentic AI Systems
+* Workflow Automation
+* Cloud Deployment & DevOps
+* Open Source Contributions
 
 ---
 
@@ -126,59 +49,180 @@ Wi-Fi Communication
 
 ### Database
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose)
 
 ### AI / ML
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow)
-![ScikitLearn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikit-learn)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge\&logo=scikit-learn)
 ![Google Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge)
 
-### Tools
+### Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino)
+
+---
+
+# 🔥 Featured Projects
+
+---
+
+## 🎓 MentorMap — AI-Powered Mentorship Platform
+
+### 🌐 Live Demo
+
+https://mentormap-seven.vercel.app/
+
+A production-ready mentorship ecosystem connecting students with experienced mentors for personalized guidance, skill development, networking, and career growth.
+
+### 🚀 Key Features
+
+* JWT Authentication with HTTP-only Cookies
+* Google OAuth Integration
+* Email Verification System
+* Role-Based Access Control
+* Student, Mentor & Admin Dashboards
+* Real-Time Messaging Platform
+* Smart Mentor Discovery
+* User Profile Management
+* Responsive Mobile-Friendly UI
+* Automated Email Notifications
+* Cloud Deployment using Vercel & Render
+
+
+
+### 🛠 Tech Stack
+
+React • Node.js • Express.js • MongoDB • JWT • Zustand • Google OAuth • Mailjet • Vercel • Render
+
+### 💡 Why It Stands Out
+
+MentorMap goes beyond a simple CRUD application by implementing production-grade authentication, role-based authorization, secure session handling, cloud deployment, real-time communication, and scalable architecture patterns used in modern SaaS applications.
+
+---
+
+## 🤖 AI HR Resume Shortlisting System
+
+An enterprise-grade AI-powered recruitment platform that intelligently evaluates, ranks, and shortlists candidates while ensuring transparency and explainability.
+
+### 🚀 Key Features
+
+* Resume Parsing
+* Job Description Analysis
+* Gemini AI Integration
+* Semantic Skill Matching
+* Deterministic Scoring Engine
+* Human Review Workflow
+* Candidate Ranking Dashboard
+* Candidate Comparison System
+* Interactive Analytics
+* PDF Report Generation
+* HTML Report Generation
+* JSON Export Support
+* Batch Resume Processing
+
+### 🧠 AI Pipeline
+
+
+
+### 🛠 Tech Stack
+
+Python • Gemini AI • Sentence Transformers • Streamlit • Pandas • NumPy • Scikit-Learn • Plotly • ReportLab
+
+### 💡 Why It Stands Out
+
+Unlike traditional AI recruitment systems that directly trust LLM-generated scores, this platform uses AI only for semantic reasoning while final scores are calculated using deterministic Python rubrics, ensuring fairness, reproducibility, transparency, and explainability.
+
+---
+
+## 💧 Smart Water Tank Monitoring & Overflow Prevention System
+
+An IoT-based smart water conservation system designed to prevent water wastage through automated monitoring and alert mechanisms.
+
+### 🚀 Key Features
+
+* Real-Time Water Level Monitoring
+* Ultrasonic Sensor-Based Detection
+* Automated Overflow Alerts
+* Email Notifications
+* Neighbor Alert System
+* Wi-Fi Connectivity
+* Remote Monitoring
+* Cloud-Based Data Logging
+* Water Conservation Focus
+
+### 🏗 Workflow
+
+```text
+Water Level Detection
+         ↓
+Threshold Reached
+         ↓
+Owner Notification
+         ↓
+No Response?
+         ↓
+Neighbor Notification
+         ↓
+Overflow Prevention
+```
+
+### 🛠 Tech Stack
+
+Arduino • ESP8266 • Ultrasonic Sensor • ThingSpeak • Embedded C • IoT • Wi-Fi Communication
+
+### 💡 Why It Stands Out
+
+Most water monitoring systems only alert the owner. This solution introduces a community-based notification mechanism where neighbors are also alerted when necessary, helping prevent water overflow and conserve resources effectively.
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=NakulGautam-dev&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NakulGautam-dev&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NakulGautam-dev&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
-## 🎯 Current Focus
+## 🌱 Currently Learning
 
-* Building AI-powered SaaS products
-* Advanced Machine Learning Systems
-* Agentic AI Workflows
-* Full Stack Applications
-* Cloud Deployment & DevOps
-* Open Source Contributions
+* Advanced Machine Learning
+* Deep Learning
+* LLM Applications
+* AI Agents
+* System Design
+* Cloud Architecture
 
 ---
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/YOUR_USERNAME
-* LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-* Email: [your.email@example.com](mailto:your.email@example.com)
+* GitHub: https://github.com/NakulGautam-dev
+* LinkedIn: https://www.linkedin.com/in/nakul-gautam-6693282a6/
+* Portfolio: Coming Soon
 
 ---
 
-### 💡 Motto
+## ⚡ Fun Fact
 
-> Building intelligent systems that create real-world impact through AI, automation, and scalable software.
+I enjoy building projects that combine multiple domains such as Full Stack Development, Artificial Intelligence, Automation, and IoT to solve real-world problems.
+
+---
+
+<h3 align="center">
+💡 Building intelligent systems that create real-world impact.
+</h3>
